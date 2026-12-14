@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="28"
+        android:theme="@style/Theme.SportComplexAndroid">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.MainActivity" />
+        <activity android:name=".ui.BookingsActivity" />
+        <activity android:name=".ui.BookingDetailActivity" />
+        <activity android:name=".ui.BookingFormActivity" />
+        <activity android:name=".ui.AnalyticsActivity" />
+        <activity android:name=".ui.FacilitiesActivity" />
+        <activity android:name=".ui.FacilityFormActivity" />
+        <activity android:name=".ui.UsersActivity" />
+        <activity android:name=".ui.AuditActivity" />
+        <activity android:name=".ui.ChangePasswordActivity" />
+
+    </application>
+</manifest>

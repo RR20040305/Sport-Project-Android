@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDetailCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BR-123456"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvDetailClient" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Клиент: Иван" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDetailPhone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Телефон: +7999..." android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDetailFacility" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Площадка: Поле №1" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDetailTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Время: 10:00 - 12:00" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDetailPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Цена: 1500 ₽" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvDetailStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Статус: CREATED" android:textColor="#2196F3" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnEdit"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Изм."
+                android:backgroundTint="#2196F3"/>
+
+            <Button
+                android:id="@+id/btnArchive"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="В архив"
+                android:backgroundTint="#FF9800"
+                android:layout_marginStart="8dp"/>
+
+            <Button
+                android:id="@+id/btnRestore"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Вернуть"
+                android:visibility="gone"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Заметки"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+            <EditText
+                android:id="@+id/etNewNote"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="Новая заметка..."
+                android:minHeight="48dp"/>
+            <Button
+                android:id="@+id/btnAddNote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Добавить"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"/>
+
+    </LinearLayout>
+</ScrollView>
